@@ -1,0 +1,5 @@
+category,input_tokens_baseline,input_tokens_simplified,output_tokens_baseline,output_tokens_simplified,latency_s_baseline,latency_s_simplified,input_token_reduction,output_token_change
+code_prompts,161.7,16.7,146.0,478.7,4.7,10.0,89.7,227.9
+learn_prompts,160.0,15.0,126.7,247.0,4.7,7.2,90.6,94.9
+lifestuff_prompts,159.3,14.3,138.3,257.7,4.5,7.4,91.0,86.3
+write_prompts,158.3,13.3,152.0,262.7,5.0,6.9,91.6,72.8

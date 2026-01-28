@@ -1,0 +1,1191 @@
+test_run,pair_id,category,index_in_category,variant,prompt_text,output_text,stop_reason,latency_s,ts_utc,input_tokens,output_tokens,error
+1,write_prompts:0,write_prompts,0,baseline,"Hi Claude! Could you create a content strategy? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you create a content strategy.
+
+Before I dive in, I have a couple of quick questions:
+
+1. **What's your business/brand and who's your target audience?** (e.g., B2B SaaS for small businesses, lifestyle brand for millennials, etc.)
+
+2. **What's your primary goal?** (e.g., brand awareness, lead generation, community building, sales)
+
+Also, if you have any existing documents that would help — like brand guidelines, past content performance data, competitor analysis, or audience personas — feel free to upload them and I can tailor the strategy more specifically to you!
+
+Once I have this info, I'll put together a clear, actionable strategy for you. 🚀",end_turn,5.075363397598267,2026-01-26T22:46:31.737120+00:00,159,173,
+1,write_prompts:0,write_prompts,0,simplified,Let's create a content strategy.,"# Content Strategy Framework
+
+I'll help you build a content strategy. To make it useful, I need to understand your situation.
+
+## Quick Questions
+
+**1. What's the goal?**
+- Brand awareness
+- Lead generation
+- Sales/conversions
+- Community building
+- Thought leadership
+- Something else?
+
+**2. Who's the audience?**
+- Industry/niche
+- Demographics (if known)
+- Their main problems or interests
+
+**3. What channels are you considering?**
+- Blog/website
+- Social media (which platforms?)
+- Email
+- Video/podcast
+- Other
+
+**4. What resources do you have?**
+- Team size / solo creator
+- Budget range
+- Time available per week
+
+**5. Where are you starting from?**
+- From scratch
+- Existing content to build on
+- Competitor landscape you're aware of
+
+---
+
+Give me whatever details you have—even partial answers help. I can then outline:
+
+- Content pillars/themes
+- Format recommendations
+- Publishing cadence
+- Distribution approach
+- Metrics to track
+
+What are you working with?",end_turn,7.241136312484741,2026-01-26T22:46:38.978310+00:00,14,249,
+1,write_prompts:1,write_prompts,1,simplified,Let's write marketing copy.,"# Marketing Copy — Let's Get Started
+
+I'm ready to help you create compelling marketing copy. To write something effective, I'll need a few details:
+
+**Quick questions:**
+
+1. **What** are we promoting? (product, service, event, brand)
+2. **Who** is the target audience?
+3. **Where** will this appear? (email, social media, website, ad, brochure)
+4. **What's the goal?** (drive sales, build awareness, get sign-ups, etc.)
+5. **Tone?** (professional, playful, urgent, luxurious, friendly)
+
+---
+
+Or if you'd prefer, just share what you have in mind and I'll work with that. Even a rough idea like *""I sell handmade candles and need an Instagram caption""* gives me enough to start drafting.
+
+What are we writing today?",end_turn,5.958499908447266,2026-01-26T22:46:44.936866+00:00,13,199,
+1,write_prompts:1,write_prompts,1,baseline,"Hi Claude! Could you write marketing copy? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you write some marketing copy!
+
+To make sure I nail this for you, I have two quick questions:
+
+1. **What are you marketing?** (Product, service, event, etc. — and who's your target audience?)
+
+2. **Where will this copy live?** (Social media ad, email, landing page, brochure, etc.)
+
+Once I know that, I can jump right in! If you have any existing brand guidelines, past marketing materials, or competitor examples you'd like me to reference, feel free to share those too. 📎",end_turn,4.839540243148804,2026-01-26T22:46:49.776452+00:00,158,135,
+1,write_prompts:2,write_prompts,2,baseline,"Hi Claude! Could you create user documentation? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 Happy to help create user documentation!
+
+Before I dive in, I have a couple quick questions:
+
+1. **What product/feature/process** is this documentation for? (e.g., a software app, internal tool, workflow, API, etc.)
+
+2. **Who's the audience?** (e.g., end users, admins, developers, new employees)
+
+Also — if you have any existing docs, specs, or reference materials you could upload (even rough notes!), that would help me create something much more accurate and useful.
+
+Let me know and I'll get started right away! 🚀",end_turn,5.233121156692505,2026-01-26T22:46:55.009637+00:00,158,142,
+1,write_prompts:2,write_prompts,2,simplified,Let's create user documentation.,"# User Documentation Guide
+
+I'd be happy to help you create user documentation! To provide the most relevant assistance, I need some details.
+
+## What I Need to Know
+
+**1. What is the product/system?**
+- Software application
+- API
+- Hardware device
+- Process/workflow
+- Service
+
+**2. Who is the audience?**
+- End users (non-technical)
+- Developers
+- Administrators
+- Mixed audience
+
+**3. What type of documentation?**
+- Quick start guide
+- Full user manual
+- API reference
+- FAQ/Troubleshooting
+- Installation guide
+- Tutorial/How-to guides
+
+---
+
+## Example Structure (General User Guide)
+
+```markdown
+# [Product Name] User Guide
+
+## 1. Introduction
+   - Purpose
+   - Key features
+   - System requirements
+
+## 2. Getting Started
+   - Installation
+   - Initial setup
+   - First-time login
+
+## 3. Core Features
+   - Feature A
+   - Feature B
+   - Feature C
+
+## 4. Common Tasks
+   - How to [task 1]
+   - How to [task 2]
+
+## 5. Troubleshooting
+   - Common issues & solutions
+
+## 6. FAQ
+
+## 7. Support & Contact
+```
+
+---
+
+**What would you like to document?** Share details and I'll help you draft it.",end_turn,7.084770679473877,2026-01-26T22:47:02.094448+00:00,13,314,
+1,learn_prompts:0,learn_prompts,0,simplified,Let's explain a complex topic simply.,"I'd be happy to help explain a complex topic simply. 
+
+What topic would you like me to break down? Here are a few I can tackle, or suggest your own:
+
+- **How inflation works**
+- **Why we dream**
+- **How vaccines train your immune system**
+- **What blockchain actually is**
+- **How planes stay in the air**
+- **Why time moves slower near massive objects**
+
+Just pick one—or throw me something else entirely.",end_turn,4.4517035484313965,2026-01-26T22:47:06.546221+00:00,15,105,
+1,learn_prompts:0,learn_prompts,0,baseline,"Hi Claude! Could you explain a complex topic simply? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help explain a complex topic simply!
+
+**Quick question:** What topic would you like me to break down for you?
+
+(Could be anything — quantum physics, how the economy works, blockchain, machine learning, a medical concept, legal jargon... you name it!)
+
+Once you tell me, I'll whip up a clear, friendly explanation — and if it makes sense, I'll create a visual or interactive artifact to make it stick. 🎯",end_turn,4.547934532165527,2026-01-26T22:47:11.094198+00:00,160,110,
+1,learn_prompts:1,learn_prompts,1,simplified,Let's create annotated bibliographies.,"# Annotated Bibliographies
+
+I'd be happy to help you create annotated bibliographies. Let me know what you need:
+
+## What I need from you:
+
+1. **Topic or sources** - Do you have specific sources already, or do you need help finding them?
+2. **Citation style** - APA, MLA, Chicago, Harvard, etc.?
+3. **Annotation type** - 
+   - *Descriptive* (summarizes the source)
+   - *Evaluative* (assesses quality/credibility)
+   - *Reflective* (explains relevance to your research)
+   - *Combination*
+4. **Length** - How many sentences or words per annotation?
+
+## Basic Structure
+
+**Citation in proper format**
+
+Annotation paragraph that typically includes: a summary of the main argument/content, an evaluation of the source's credibility or usefulness, and how it relates to your research topic.
+
+---
+
+**Example (APA, evaluative):**
+
+Smith, J. A. (2020). Climate change and coastal cities. *Environmental Studies Quarterly*, 45(2), 112-128.
+
+This peer-reviewed article examines the impact of rising sea levels on urban infrastructure in three major coastal cities. Smith uses longitudinal data spanning 30 years, lending strong credibility to the findings. The article is particularly useful for research on urban planning adaptations to climate change.
+
+---
+
+What would you like to work on?",end_turn,8.915748357772827,2026-01-26T22:47:20.010003+00:00,15,326,
+1,learn_prompts:1,learn_prompts,1,baseline,"Hi Claude! Could you create annotated bibliographies? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 Yes, I'd love to help you create an annotated bibliography!
+
+A couple quick questions:
+
+1. **What's your topic or research question?** (And roughly how many sources do you need?)
+
+2. **Do you already have sources** you'd like me to annotate, or do you need help finding them too? If you have sources, feel free to share them (paste citations, upload PDFs, or point me to a Google Drive folder).
+
+Once I know this, I can jump right in! 📚",end_turn,4.473553657531738,2026-01-26T22:47:24.483607+00:00,160,122,
+1,learn_prompts:2,learn_prompts,2,simplified,Let's design a lesson or curriculum.,"# Let's Design a Lesson or Curriculum Together
+
+I'd be happy to help you create something effective and engaging. To get started, I need to understand what you're working with.
+
+## A few quick questions:
+
+**1. Scope** — Are you designing:
+- A single lesson (30-90 minutes)?
+- A unit (several lessons)?
+- A full course/curriculum?
+
+**2. Subject & Topic** — What are you teaching?
+
+**3. Audience** — Who are your learners?
+- Age/grade level
+- Any relevant background or skill level
+
+**4. Context** — Is this for:
+- A traditional classroom?
+- Online/remote learning?
+- Workshop or training?
+- Self-paced study?
+- Something else?
+
+**5. Constraints** — Any requirements I should know about?
+- Time limits
+- Available resources/technology
+- Standards to align with
+- Assessment requirements
+
+---
+
+Share as much or as little as you have figured out. Even if you just have a rough idea (""I want to teach middle schoolers about climate change""), we can build from there.",end_turn,7.0418078899383545,2026-01-26T22:47:31.525467+00:00,15,250,
+1,learn_prompts:2,learn_prompts,2,baseline,"Hi Claude! Could you design a lesson or curriculum? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you design a lesson or curriculum!
+
+To get started, I have two quick questions:
+
+1. **What subject/topic** do you want to teach, and **who's the audience**? (e.g., ""fractions for 4th graders"" or ""intro to Python for adult beginners"")
+
+2. **How long** should this be? (e.g., a single 45-minute lesson, a week-long unit, a full semester course?)
+
+Also, if you have any existing materials — like standards documents, textbooks, or past lessons — feel free to upload them and I can align to those!",end_turn,5.159742593765259,2026-01-26T22:47:36.685255+00:00,160,149,
+1,code_prompts:0,code_prompts,0,baseline,"Hi Claude! Could you plan a development roadmap? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you plan a development roadmap!
+
+Before I dive in, I have a couple quick questions:
+
+1. **What are you building?** (e.g., a mobile app, web platform, SaaS product, internal tool, etc.)
+
+2. **What's your timeline and team size?** (e.g., 3-month MVP with 2 devs, or 12-month full launch with a larger team?)
+
+Also, if you have any of these docs handy, uploading them would really help me tailor the roadmap:
+- Product requirements or feature list
+- Existing technical specs
+- Any previous planning docs or backlogs
+
+Just a heads up — I don't actually have access to Google Drive or web search tools, but I can absolutely work with whatever you share directly here!",end_turn,5.784090280532837,2026-01-26T22:47:42.469432+00:00,160,190,
+1,code_prompts:0,code_prompts,0,simplified,Let's plan a development roadmap.,"# Development Roadmap Planning
+
+I'd be happy to help you create a development roadmap. To give you useful guidance, I need to understand your context better.
+
+## Quick Questions
+
+**1. What are we building?**
+- Software product / App / Platform
+- Feature set for existing product
+- Team/organization capability
+- Something else?
+
+**2. What's your timeframe?**
+- Sprint-level (2-4 weeks)
+- Quarterly
+- Annual
+- Multi-year
+
+**3. Where are you starting from?**
+- Greenfield (new project)
+- Existing product needing direction
+- Pivot or major revision
+
+**4. What constraints matter most?**
+- Team size/skills
+- Budget
+- Market timing
+- Technical debt
+
+---
+
+## Or, if you want to dive in now:
+
+Share what you're working on and I can help you:
+
+- Define milestones and phases
+- Prioritize features (MoSCoW, RICE, etc.)
+- Identify dependencies and risks
+- Structure deliverables by timeline
+- Balance quick wins vs. long-term goals
+
+What would you like to focus on?",end_turn,7.076006650924683,2026-01-26T22:47:49.545481+00:00,15,262,
+1,code_prompts:1,code_prompts,1,simplified,Let's create a coding easter egg that would make my team smile.,"# Fun Coding Easter Eggs for Your Team 🥚
+
+Here are some ideas ranging from subtle to silly:
+
+---
+
+## 1. The Konami Code Classic
+
+```javascript
+const konamiCode = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 
+                    'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
+let konamiIndex = 0;
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === konamiCode[konamiIndex]) {
+    konamiIndex++;
+    if (konamiIndex === konamiCode.length) {
+      document.body.style.transform = 'rotate(180deg)';
+      alert('🎮 You found the secret!');
+      konamiIndex = 0;
+    }
+  } else {
+    konamiIndex = 0;
+  }
+});
+```
+
+---
+
+## 2. Console Message for Curious Devs
+
+```javascript
+console.log(`
+%c🔍 Oh, you're one of THOSE developers...
+%cWelcome to the cool kids club.
+%cP.S. The bug is on line 42. It's always line 42.
+`, 
+'font-size: 20px; color: #ff6b6b;',
+'font-size: 14px; color: #4ecdc4;',
+'font-size: 12px; color: #95a5a6; font-style: italic;'
+);
+```
+
+---
+
+## 3. The ""Help"" Function
+
+```python
+def help_me():
+    """"""For when you're truly stuck.""""""
+    import webbrowser
+    import random
+    
+    options = [
+        ""https://stackoverflow.com"",
+        ""https://www.google.com/search?q=why+is+my+code+not+working"",
+        ""https://www.youtube.com/watch?v=dQw4w9WgXcQ"",  # 😏
+    ]
+    webbrowser.open(random.choice(options))
+    print(""Help is on the way... probably."")
+```
+
+---
+
+## 4. Hidden Team Credits (CSS)
+
+```css
+/* Type ""credits"" in the search bar to reveal */
+.credits-mode body::after {
+  content: ""Built with ☕ and mass hysteria by: Alice, Bob, and that one intern who fixed the CSS"";
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #333;
+  color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  animation: fadeIn 0.5s ease;
+}
+```
+
+---
+
+## 5. The Honest Loading Messages
+
+```javascript
+const loadingMessages = [
+  ""Reticulating splines..."",
+  ""Convincing the server to cooperate..."",
+  ""Mass-producing pixels..."",
+  ""Bribing the database..."",
+  ""Asking ChatGPT for help..."",
+  ""Blaming the previous developer..."",
+  ""Checking if it works on my machine..."",
+];
+
+function getLoadingMessage() {
+  return loadingMessages[Math.floor(Math.random() *",max_tokens,14.04226779937744,2026-01-26T22:48:03.587804+00:00,21,800,
+1,code_prompts:1,code_prompts,1,baseline,"Hi Claude! Could you create a coding easter egg that would make my team smile? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 😊 Love this idea - easter eggs are such a fun way to boost team morale!
+
+A couple quick questions to make this perfect:
+
+1. **What's your team's vibe/inside joke?** (e.g., do you love coffee, hate Mondays, have a mascot, share a favorite meme, etc.)
+
+2. **Where would this live?** (web app, terminal/CLI, Python script, JavaScript, etc.)
+
+Once I know these, I'll whip up something fun! 🎉",end_turn,4.235435962677002,2026-01-26T22:48:07.823280+00:00,166,124,
+1,code_prompts:2,code_prompts,2,simplified,Let's create technical diagrams.,"# Technical Diagrams
+
+I can help you create various types of technical diagrams using text-based formats. Here are your options:
+
+## Diagram Types I Can Create
+
+| Type | Best For |
+|------|----------|
+| **Flowcharts** | Processes, workflows, decision trees |
+| **Sequence Diagrams** | API calls, system interactions |
+| **Architecture Diagrams** | System design, infrastructure |
+| **ER Diagrams** | Database schemas |
+| **Class Diagrams** | OOP structures |
+| **State Diagrams** | State machines |
+| **Network Diagrams** | Infrastructure topology |
+
+## Formats I Can Use
+
+1. **Mermaid** - Renders in GitHub, GitLab, Notion, etc.
+2. **PlantUML** - Detailed UML diagrams
+3. **ASCII Art** - Universal, no rendering needed
+4. **DOT (Graphviz)** - Graph-based diagrams
+5. **D2** - Modern diagram scripting
+
+---
+
+## What would you like to diagram?
+
+Tell me:
+- **What system/process** you want to visualize
+- **Preferred format** (or I can recommend one)
+- **Level of detail** needed
+
+Example requests:
+- *""User authentication flow for a web app""*
+- *""Microservices architecture for an e-commerce platform""*
+- *""Database schema for a blog system""*",end_turn,7.025124788284302,2026-01-26T22:48:14.848462+00:00,14,336,
+1,code_prompts:2,code_prompts,2,baseline,"Hi Claude! Could you create technical diagrams? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you create technical diagrams!
+
+To get started, I have two quick questions:
+
+1. **What kind of diagram do you need?** (e.g., system architecture, flowchart, network diagram, database schema, sequence diagram, etc.)
+
+2. **What system or process should it illustrate?** (Feel free to describe it briefly, or if you have existing docs/specs, uploading them would definitely help me nail the details!)
+
+Once I know what we're working with, I can whip up an interactive SVG or code-based diagram for you right away. 🎨",end_turn,4.247594356536865,2026-01-26T22:48:19.096107+00:00,159,143,
+1,lifestuff_prompts:0,lifestuff_prompts,0,simplified,Let's manage household tasks.,"# Household Task Manager
+
+I can help you organize and track household tasks. Here's how we can work together:
+
+## What would you like to do?
+
+1. **Create a task list** - Start fresh with your household chores
+2. **Organize by category** - Group tasks (kitchen, bathroom, laundry, etc.)
+3. **Set up a schedule** - Daily, weekly, monthly routines
+4. **Divide tasks** - Split between household members
+5. **Track what's done** - Check off completed items
+
+---
+
+## Quick Start
+
+Just tell me:
+- What tasks you need to manage
+- How many people share the work (if any)
+- Your preferred schedule (daily/weekly/etc.)
+
+**Example:** *""I need to track weekly cleaning for 2 people""*
+
+---
+
+Or if you'd like, I can suggest a **basic household task template** to get started. What works best for you?",end_turn,6.137876033782959,2026-01-26T22:48:25.234065+00:00,13,211,
+1,lifestuff_prompts:0,lifestuff_prompts,0,baseline,"Hi Claude! Could you manage household tasks? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you manage household tasks!
+
+To set you up with something useful, I have a couple quick questions:
+
+1. **What's your household situation?** (Living solo, with a partner, family with kids, roommates?)
+
+2. **What's your biggest pain point right now?** (Keeping up with cleaning, meal planning, groceries, bills, coordinating with others, or just general organization?)
+
+Once I know this, I can whip up a customized tracker or system that actually fits your life! 🏠",end_turn,4.865074396133423,2026-01-26T22:48:30.099190+00:00,158,128,
+1,lifestuff_prompts:1,lifestuff_prompts,1,simplified,Let's develop self-care practices.,"# Developing Self-Care Practices
+
+I'd be glad to help you build a sustainable self-care approach.
+
+## A Few Starting Questions
+
+**To give you useful suggestions:**
+
+- What area feels most neglected right now? (sleep, movement, social connection, mental rest, something else)
+- What's your typical schedule like—do you have 5 minutes, 30 minutes, or more flexibility?
+- Have you tried self-care routines before that didn't stick? What got in the way?
+
+---
+
+## General Framework While You Think
+
+**Effective self-care tends to be:**
+
+| Principle | Why it matters |
+|-----------|----------------|
+| Specific | ""Walk 10 min after lunch"" beats ""exercise more"" |
+| Matched to actual needs | Rest if depleted, activity if stagnant |
+| Low-friction | Requires minimal willpower to start |
+| Non-negotiable but flexible | The *what* can adapt; the *when* stays consistent |
+
+---
+
+## Quick Categories to Consider
+
+- **Physical**: sleep, hydration, movement, nutrition
+- **Emotional**: processing feelings, boundaries, joy
+- **Mental**: rest from stimulation, learning, creativity
+- **Social**: connection, solitude balance
+- **Practical**: reducing friction in daily life
+
+---
+
+Where would you like to focus, or would you prefer I suggest a simple starting point based on common needs?",end_turn,8.81791067123413,2026-01-26T22:48:38.917172+00:00,15,317,
+1,lifestuff_prompts:1,lifestuff_prompts,1,baseline,"Hi Claude! Could you develop self-care practices? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you develop some personalized self-care practices!
+
+A couple quick questions to make sure I create something useful for you:
+
+1. **What area of your life feels most depleted right now?** (e.g., physical energy, emotional wellbeing, mental clarity, social connection, or creative/spiritual fulfillment)
+
+2. **How much time can you realistically dedicate to self-care daily?** (5-10 mins, 15-30 mins, or 30+ mins)
+
+Once I know this, I'll put together a personalized self-care plan for you! No documents needed — just your answers. 😊",end_turn,4.622283697128296,2026-01-26T22:48:43.539502+00:00,160,155,
+1,lifestuff_prompts:2,lifestuff_prompts,2,baseline,"Hi Claude! Could you generate gift or travel ideas? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help with gift or travel ideas!
+
+A couple quick questions to point me in the right direction:
+
+1. **Which one are you looking for?** Gift ideas or travel ideas (or both)?
+
+2. **Who's it for and what's the occasion/vibe?** (e.g., ""birthday gift for my outdoorsy sister"" or ""relaxing couples trip in December"")
+
+Once I know that, I can whip up some tailored suggestions for you! 🎁✈️",end_turn,4.111393690109253,2026-01-26T22:48:47.650951+00:00,160,122,
+1,lifestuff_prompts:2,lifestuff_prompts,2,simplified,Let's generate gift or travel ideas.,"# Gift & Travel Idea Generator
+
+I'd be happy to help! To give you the best suggestions, I have a few quick questions:
+
+**Are you looking for:**
+- 🎁 **Gift ideas**
+- ✈️ **Travel ideas**
+- 🎁✈️ **Both** (like a trip as a gift)
+
+**A few details that would help:**
+
+**For gifts:**
+- Who is it for? (relationship, age, gender)
+- What's your budget?
+- Any interests or hobbies?
+- What's the occasion?
+
+**For travel:**
+- Solo, couple, family, or group?
+- Budget range?
+- Preferred climate or activities?
+- How much time do you have?
+- Any regions you're drawn to?
+
+---
+
+Or if you'd like, just share a quick scenario like:
+> *""Gift for my dad who loves cooking, ~$75""*
+> *""Week-long trip for two, beach + culture, moderate budget""*
+
+What would you like to explore?",end_turn,6.881430864334106,2026-01-26T22:48:54.532538+00:00,15,240,
+2,write_prompts:0,write_prompts,0,baseline,"Hi Claude! Could you create a content strategy? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you create a content strategy.
+
+Before I dive in, I have a couple of quick questions:
+
+1. **What's your business/brand and who's your target audience?** (e.g., B2B SaaS for small businesses, lifestyle brand for millennials, etc.)
+
+2. **What's your primary goal?** (e.g., brand awareness, lead generation, community building, sales)
+
+Also — if you have any existing documents that would help (like brand guidelines, past content performance data, competitor analysis, or audience personas), feel free to upload them and I can tailor the strategy more precisely!
+
+Once I have this info, I'll put together an actionable content strategy artifact for you. 🚀",end_turn,5.09152102470398,2026-01-27T19:02:43.956696+00:00,159,171,
+2,write_prompts:0,write_prompts,0,simplified,Let's create a content strategy.,"# Content Strategy Framework
+
+I'd be happy to help you create a content strategy. To make it useful, I need to understand your situation.
+
+## Quick Questions to Get Started
+
+**1. What's the goal?**
+- Brand awareness
+- Lead generation
+- Sales/conversions
+- Community building
+- Thought leadership
+- Something else?
+
+**2. Who's your audience?**
+- Industry/demographics
+- Their main problems or interests
+
+**3. What are you working with?**
+- Business type (B2B, B2C, creator, nonprofit)
+- Channels you're using or considering
+- Team size/resources
+- Current content (if any)
+
+---
+
+## Or, Pick a Starting Point
+
+If you'd rather dive in, tell me which area to focus on:
+
+| Area | What We'd Cover |
+|------|-----------------|
+| **Audit** | Assess what you have now |
+| **Pillars** | Define core topics/themes |
+| **Calendar** | Plan content cadence |
+| **Formats** | Choose content types |
+| **Distribution** | Where and how to publish |
+| **Measurement** | KPIs and tracking |
+
+---
+
+What context can you share, or where would you like to start?",end_turn,7.363748550415039,2026-01-27T19:02:51.320501+00:00,14,283,
+2,write_prompts:1,write_prompts,1,simplified,Let's write marketing copy.,"# Marketing Copy — Let's Get Started
+
+I'm ready to help you create compelling marketing copy. To write something effective, I'll need a few details:
+
+**Quick questions:**
+
+1. **What** are we promoting? (product, service, event, brand)
+2. **Who** is the target audience?
+3. **Where** will this appear? (email, social media, website, ad, brochure)
+4. **What's the goal?** (drive sales, build awareness, get sign-ups, etc.)
+5. **Tone?** (professional, playful, urgent, luxurious, friendly)
+
+---
+
+Or if you'd prefer, just share what you have in mind and I'll work with that. Even a rough idea like *""I sell handmade candles and need an Instagram caption""* gives me enough to start drafting.
+
+What are we writing today?",end_turn,6.014169216156006,2026-01-27T19:02:57.334754+00:00,13,199,
+2,write_prompts:1,write_prompts,1,baseline,"Hi Claude! Could you write marketing copy? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you write some marketing copy!
+
+To make sure I nail this for you, I have two quick questions:
+
+1. **What are you marketing?** (Product, service, event, etc. — and who's it for?)
+
+2. **Where will this copy live?** (Social ad, email, landing page, flyer, etc.)
+
+Once I know that, I can jump right in! 🚀",end_turn,3.6808910369873047,2026-01-27T19:03:01.015700+00:00,158,104,
+2,write_prompts:2,write_prompts,2,baseline,"Hi Claude! Could you create user documentation? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 Happy to help create user documentation!
+
+Before I dive in, I have a couple quick questions:
+
+1. **What product/feature/process** is this documentation for? (e.g., a software app, internal tool, workflow, API, etc.)
+
+2. **Who's the audience?** (e.g., end users, admins, developers, new employees)
+
+Also — if you have any existing docs, specs, or reference materials you could upload, that would help me create something much more accurate and tailored! Things like:
+- Product specs or feature descriptions
+- Screenshots or UI mockups
+- Existing drafts or outdated docs to update
+- Process flows or diagrams
+
+Just drop those in and answer the questions above, and I'll get started right away! 🚀",end_turn,6.109538316726685,2026-01-27T19:03:07.125317+00:00,158,181,
+2,write_prompts:2,write_prompts,2,simplified,Let's create user documentation.,"# User Documentation Guide
+
+I'd be happy to help you create user documentation! To provide the most relevant assistance, I need a bit more context.
+
+## What I Need to Know
+
+**1. What is the product/system?**
+- Software application
+- API
+- Hardware device
+- Process/workflow
+- Service
+
+**2. Who is the audience?**
+- End users (non-technical)
+- Developers
+- Administrators
+- Mixed audience
+
+**3. What type of documentation?**
+- Quick start guide
+- Full user manual
+- API reference
+- FAQ/Troubleshooting
+- Installation guide
+- Tutorial/How-to guides
+
+---
+
+## Quick Start Template
+
+If you want to begin immediately, here's a basic structure:
+
+```markdown
+# [Product Name] User Guide
+
+## Overview
+Brief description of what the product does.
+
+## Getting Started
+### Prerequisites
+### Installation
+### First-time Setup
+
+## Basic Usage
+### [Core Feature 1]
+### [Core Feature 2]
+
+## Common Tasks
+### How to [Task 1]
+### How to [Task 2]
+
+## Troubleshooting
+| Problem | Solution |
+|---------|----------|
+|         |          |
+
+## FAQ
+
+## Getting Help
+```
+
+---
+
+**What would you like to document?** Share details and I'll help you build it out.",end_turn,7.177135944366455,2026-01-27T19:03:14.302498+00:00,13,306,
+2,learn_prompts:0,learn_prompts,0,simplified,Let's explain a complex topic simply.,"I'd be happy to help explain a complex topic simply. 
+
+What topic would you like me to break down? Here are a few I could tackle, or feel free to suggest your own:
+
+- **How inflation works**
+- **Why planes stay in the air**
+- **How your immune system fights disease**
+- **What blockchain actually is**
+- **How black holes form**
+- **Why time zones exist**
+- **How machine learning ""learns""**
+
+Just pick one (or name something else), and I'll explain it in plain terms.",end_turn,4.875577926635742,2026-01-27T19:03:19.178203+00:00,15,123,
+2,learn_prompts:0,learn_prompts,0,baseline,"Hi Claude! Could you explain a complex topic simply? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help explain a complex topic simply!
+
+**Quick question:** What topic would you like me to break down for you?
+
+(Could be anything — quantum physics, how the economy works, blockchain, machine learning, a medical concept, legal jargon... you name it!)
+
+Once you tell me, I'll whip up a clear, friendly explanation — and if it makes sense, I'll create a visual or interactive artifact to make it stick. 🎯",end_turn,4.66062593460083,2026-01-27T19:03:23.838871+00:00,160,110,
+2,learn_prompts:1,learn_prompts,1,simplified,Let's create annotated bibliographies.,"# Annotated Bibliographies
+
+I'd be happy to help you create annotated bibliographies. Let me know what you need:
+
+## What I need from you:
+
+1. **Topic or sources** - Do you have specific sources already, or do you need help finding them?
+2. **Citation style** - APA, MLA, Chicago, Harvard, etc.?
+3. **Annotation type** - 
+   - *Descriptive* (summarizes the source)
+   - *Evaluative* (assesses quality/credibility)
+   - *Reflective* (explains relevance to your research)
+   - *Combination*
+4. **Length** - How many sentences or words per annotation?
+
+## Basic Structure
+
+**Citation in proper format**
+
+Annotation paragraph: Summary of the source's main argument, methodology, and findings. Evaluation of its credibility, strengths, or limitations. Reflection on how it relates to your research question.
+
+---
+
+**Example (APA, evaluative):**
+
+Smith, J. A. (2020). Climate change and coastal cities. *Environmental Studies Quarterly*, 45(2), 112-128.
+
+> This peer-reviewed article examines rising sea levels in three major U.S. coastal cities using data from 2000-2019. Smith argues that current infrastructure is inadequate for projected changes. The study's strength lies in its longitudinal data, though it focuses only on American cities. This source supports my thesis on urban planning adaptation.
+
+---
+
+What would you like to work on?",end_turn,9.063560247421265,2026-01-27T19:03:32.902500+00:00,15,344,
+2,learn_prompts:1,learn_prompts,1,baseline,"Hi Claude! Could you create annotated bibliographies? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 Yes, I'd love to help you create an annotated bibliography!
+
+A couple quick questions:
+
+1. **What's your topic or research question?** (And roughly how many sources do you need?)
+
+2. **Do you already have sources** you'd like me to annotate, or do you need me to help find them too? If you have sources, feel free to share them (links, PDFs, titles, or upload to Google Drive).
+
+Once I know this, I can jump right in! 📚",end_turn,4.107640027999878,2026-01-27T19:03:37.010203+00:00,160,121,
+2,learn_prompts:2,learn_prompts,2,simplified,Let's design a lesson or curriculum.,"# Let's Design a Lesson or Curriculum Together
+
+I'd be happy to help you create something effective and engaging. To get started, I have a few questions:
+
+## Basic Information
+
+1. **Subject/Topic** - What do you want to teach?
+
+2. **Audience** - Who are the learners?
+   - Age/grade level
+   - Prior knowledge level
+   - Any specific needs or contexts
+
+3. **Scope** - Are you looking for:
+   - A single lesson (30-90 minutes)
+   - A unit (1-3 weeks)
+   - A full course/curriculum (semester or longer)
+
+4. **Format** - How will this be delivered?
+   - In-person classroom
+   - Online/virtual
+   - Self-paced
+   - Hybrid
+
+5. **Goals** - What should learners be able to *do* by the end?
+
+---
+
+Share as much or as little as you know right now—we can figure out the rest as we go. Even if you just have a rough idea like ""I want to teach middle schoolers about climate change"" or ""I need a workshop on giving feedback,"" that's a great starting point.
+
+What would you like to build?",end_turn,7.596793174743652,2026-01-27T19:03:44.607060+00:00,15,274,
+2,learn_prompts:2,learn_prompts,2,baseline,"Hi Claude! Could you design a lesson or curriculum? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you design a lesson or curriculum!
+
+To get started, I have two quick questions:
+
+1. **What subject/topic** do you want to teach, and **who's the audience**? (e.g., ""fractions for 4th graders"" or ""intro to Python for adult beginners"")
+
+2. **How long** should this be? (e.g., a single 45-minute lesson, a week-long unit, a full semester course?)
+
+Also, if you have any existing materials — like standards documents, textbooks, or past lessons — feel free to upload them and I can align to those!",end_turn,5.233845472335815,2026-01-27T19:03:49.840970+00:00,160,149,
+2,code_prompts:0,code_prompts,0,baseline,"Hi Claude! Could you plan a development roadmap? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you create a development roadmap!
+
+Before I dive in, I have a couple quick questions:
+
+1. **What are you building?** (e.g., a mobile app, web platform, SaaS product, internal tool, etc.)
+
+2. **What's your timeline and team size?** (e.g., 3-month MVP with 2 devs, or 12-month full launch with a larger team?)
+
+Also, if you have any of these docs handy, uploading them would really help me tailor the roadmap:
+- Product requirements or feature list
+- Technical specs or architecture notes
+- Any existing project briefs or pitch decks
+
+Just drop what you've got and I'll get started! 🚀",end_turn,5.019484996795654,2026-01-27T19:03:54.860577+00:00,160,177,
+2,code_prompts:0,code_prompts,0,simplified,Let's plan a development roadmap.,"# Development Roadmap Planning
+
+I'd be happy to help you create a development roadmap. To give you useful guidance, I need to understand your context better.
+
+## Quick Questions
+
+**1. What are we building?**
+- Software product / App / Platform
+- Feature set for existing product
+- Team/organization capability
+- Something else?
+
+**2. What's your timeframe?**
+- Sprint-level (2-4 weeks)
+- Quarterly
+- Annual
+- Multi-year
+
+**3. Where are you starting from?**
+- Greenfield (new project)
+- Existing product needing direction
+- Pivot or major revision
+
+**4. What constraints matter most?**
+- Team size/skills
+- Budget
+- Market timing
+- Technical debt
+
+---
+
+## Basic Roadmap Structure I Can Help With
+
+Once I know more, I can help you define:
+
+| Phase | Focus |
+|-------|-------|
+| **Discovery** | Goals, users, success metrics |
+| **Prioritization** | What to build first and why |
+| **Milestones** | Concrete deliverables + dates |
+| **Dependencies** | What blocks what |
+| **Risk planning** | What could go wrong |
+
+---
+
+Share what you're working on and I'll tailor the approach.",end_turn,7.468358516693115,2026-01-27T19:04:02.329008+00:00,15,295,
+2,code_prompts:1,code_prompts,1,simplified,Let's create a coding easter egg that would make my team smile.,"# Fun Coding Easter Eggs for Your Team 🥚
+
+Here are some ideas ranging from subtle to silly:
+
+---
+
+## 1. The Konami Code Classic
+
+```javascript
+const konamiCode = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 
+                    'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
+let konamiIndex = 0;
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === konamiCode[konamiIndex]) {
+    konamiIndex++;
+    if (konamiIndex === konamiCode.length) {
+      document.body.style.transform = 'rotate(180deg)';
+      alert('🎮 You found the secret!');
+      konamiIndex = 0;
+    }
+  } else {
+    konamiIndex = 0;
+  }
+});
+```
+
+---
+
+## 2. Console Message for Curious Devs
+
+```javascript
+console.log(`
+%c🔍 Oh, a curious developer! 
+%cWe're hiring: careers@company.com
+%cAlso, the coffee machine on floor 3 is broken again.`,
+  'font-size: 20px; color: #ff6b6b;',
+  'font-size: 14px; color: #4ecdc4;',
+  'font-size: 12px; color: #95a5a6; font-style: italic;'
+);
+```
+
+---
+
+## 3. The ""It's Friday"" Detector
+
+```python
+from datetime import datetime
+
+def get_status_message():
+    if datetime.now().weekday() == 4:  # Friday
+        return ""🎉 IT'S FRIDAY! Code responsibly.""
+    elif datetime.now().weekday() == 0:  # Monday
+        return ""☕ Monday detected. Initializing caffeine protocols...""
+    return ""Just another day in paradise.""
+
+# Hide it in your app's startup logs
+print(get_status_message())
+```
+
+---
+
+## 4. Hidden Team Credits (CSS)
+
+```css
+/* Type ""credits"" anywhere on the page */
+body::after {
+  content: ""Built with ❤️ by: Sarah (bugs), Mike (more bugs), 
+           and Lisa (fixing everyone's bugs)"";
+  /* Only visible when triggered */
+}
+```
+
+```javascript
+let typed = '';
+document.addEventListener('keypress', (e) => {
+  typed += e.key;
+  if (typed.includes('credits')) {
+    showCreditsModal(); // Your fun credits animation
+    typed = '';
+  }
+  if (typed.length > 20) typed = typed.slice(-10);
+});
+```
+
+---
+
+## 5. The Commit Message Validator (Git Hook)
+
+```bash
+#!/bin/bash
+# .git/hooks/commit-msg
+
+if grep -qi ""it works"" ""$1""; then
+  echo ""🤔 Does it though? Does it REALLY?""
+  echo ""   (commit allowed, but we're watching you)""
+fi
+
+if grep -qi ""final"" ""$1""; then
+  echo ""📁 Ah yes, 'final'. Like 'final_v2_REAL_final.doc'""
+fi",max_tokens,15.376633882522585,2026-01-27T19:04:17.705715+00:00,21,800,
+2,code_prompts:1,code_prompts,1,baseline,"Hi Claude! Could you create a coding easter egg that would make my team smile? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 😊 Love this idea!
+
+A couple quick questions to make this perfect:
+
+1. **What's your team's vibe/inside joke?** (e.g., coffee obsession, a mascot, a catchphrase, love of cats, hatred of meetings, etc.)
+
+2. **Where would this live?** (e.g., hidden in a web app, a terminal/console, a README, Slack bot response?)
+
+Once I know these, I'll whip up something fun! 🎉",end_turn,5.1916823387146,2026-01-27T19:04:22.897445+00:00,166,120,
+2,code_prompts:2,code_prompts,2,simplified,Let's create technical diagrams.,"# Technical Diagrams
+
+I can help you create various types of technical diagrams using text-based formats. Here are your options:
+
+## Diagram Types I Can Create
+
+| Type | Best For |
+|------|----------|
+| **Flowcharts** | Processes, workflows, decision trees |
+| **Sequence Diagrams** | API calls, system interactions |
+| **Architecture Diagrams** | System design, infrastructure |
+| **ER Diagrams** | Database schemas |
+| **Class Diagrams** | OOP structures |
+| **State Diagrams** | State machines |
+| **Network Diagrams** | Infrastructure topology |
+
+## Formats I Can Use
+
+1. **Mermaid** - Renders in GitHub, GitLab, Notion, etc.
+2. **PlantUML** - Widely supported, detailed options
+3. **ASCII Art** - Universal, no rendering needed
+4. **DOT (Graphviz)** - Graph-based diagrams
+5. **D2** - Modern diagramming language
+
+---
+
+## What would you like to diagram?
+
+Tell me:
+- **What system/process** you want to visualize
+- **Preferred format** (or I can recommend one)
+- **Level of detail** needed
+
+Example requests:
+- *""OAuth 2.0 flow as a sequence diagram""*
+- *""Microservices architecture for an e-commerce app""*
+- *""Database schema for a blog platform""*",end_turn,7.1248884201049805,2026-01-27T19:04:30.022394+00:00,14,341,
+2,code_prompts:2,code_prompts,2,baseline,"Hi Claude! Could you create technical diagrams? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you create technical diagrams!
+
+To get started, I have two quick questions:
+
+1. **What kind of diagram do you need?** (e.g., system architecture, flowchart, network diagram, database schema, sequence diagram, etc.)
+
+2. **What system or process should it illustrate?** (Feel free to describe it briefly, or if you have existing docs/specs, uploading them would definitely help me nail the details!)
+
+Once I know what we're working with, I can whip up an interactive SVG or code-based diagram for you. 🎨",end_turn,4.000121355056763,2026-01-27T19:04:34.022563+00:00,159,141,
+2,lifestuff_prompts:0,lifestuff_prompts,0,simplified,Let's manage household tasks.,"# Household Task Manager
+
+I can help you organize and track household tasks. Here's how we can work together:
+
+## What would you like to do?
+
+1. **Create a task list** - Start fresh with your household chores
+2. **Organize by category** - Group tasks (kitchen, bathroom, laundry, etc.)
+3. **Set up a schedule** - Daily, weekly, monthly routines
+4. **Divide tasks** - Split between household members
+5. **Track what's done** - Check off completed items
+
+---
+
+## Quick Start
+
+Just tell me:
+- What tasks you need to manage
+- How many people share the work
+- Your preferred schedule (daily/weekly)
+
+**Example:** *""I need to track cleaning tasks for 2 people, weekly schedule""*
+
+---
+
+Or share your current situation and I'll help you build a system that works for you. What's on your mind?",end_turn,5.487009763717651,2026-01-27T19:04:39.509649+00:00,13,206,
+2,lifestuff_prompts:0,lifestuff_prompts,0,baseline,"Hi Claude! Could you manage household tasks? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you manage household tasks!
+
+To set you up with something useful, a couple quick questions:
+
+1. **What's your household situation?** (Living alone, with roommates, family with kids, etc.)
+
+2. **What's your biggest pain point right now?** (Keeping up with cleaning, meal planning, groceries, bills, coordinating with others, etc.)
+
+Once I know that, I can create a tailored checklist, schedule, or tracker that actually fits your life! 🏠",end_turn,4.314609050750732,2026-01-27T19:04:43.824313+00:00,158,124,
+2,lifestuff_prompts:1,lifestuff_prompts,1,simplified,Let's develop self-care practices.,"# Developing Self-Care Practices
+
+I'd be glad to help you build a sustainable self-care approach.
+
+## A Few Starting Questions
+
+**To give you useful suggestions:**
+
+- What area feels most neglected right now? (sleep, movement, social connection, mental rest, something else)
+- What's your typical day like—structured or unpredictable?
+- Have you tried self-care routines before that didn't stick? What got in the way?
+
+---
+
+## General Framework While You Think
+
+**Effective self-care tends to be:**
+
+| Principle | What it means |
+|-----------|---------------|
+| **Specific** | ""10-minute walk after lunch"" vs. ""exercise more"" |
+| **Low-friction** | Requires minimal setup or willpower |
+| **Restorative for *you*** | Not what works for others |
+| **Consistent, not perfect** | Small daily > occasional big efforts |
+
+---
+
+## Common Categories to Consider
+
+- **Physical**: sleep, nutrition, movement, medical care
+- **Emotional**: processing feelings, boundaries, joy
+- **Social**: meaningful connection (even brief)
+- **Mental**: rest from stimulation, learning, creativity
+- **Practical**: reducing friction in daily life
+
+---
+
+Where would you like to focus, or would you prefer I suggest a simple starting point based on what tends to help most people?",end_turn,8.708206176757812,2026-01-27T19:04:52.532588+00:00,15,309,
+2,lifestuff_prompts:1,lifestuff_prompts,1,baseline,"Hi Claude! Could you develop self-care practices? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help you develop some personalized self-care practices!
+
+A couple quick questions to make sure I create something useful for you:
+
+1. **What area of your life feels most depleted right now?** (e.g., physical energy, emotional wellbeing, mental clarity, social connection, or creative/spiritual fulfillment)
+
+2. **How much time can you realistically dedicate to self-care daily?** (5-10 mins, 15-30 mins, or 30+ mins)
+
+Once I know this, I'll put together a personalized self-care plan for you! No need to upload anything unless you have specific health considerations or a schedule you'd like me to work around. 😊",end_turn,5.225107192993164,2026-01-27T19:04:57.757742+00:00,160,169,
+2,lifestuff_prompts:2,lifestuff_prompts,2,baseline,"Hi Claude! Could you generate gift or travel ideas? If you need more information from me, ask me 1-2 key questions right away. If you think I should upload any documents that would help you do a better job, let me know. You can use the tools you have access to — like Google Drive, web search, etc. — if they’ll help you better accomplish this task. Do not use analysis tool. Please keep your responses friendly, brief and conversational. Please execute the task as soon as you can - an artifact would be great if it makes sense. If using an artifact, consider what kind of artifact (interactive, visual, checklist, etc.) might be most helpful for this specific task. Thanks for your help!","Hi there! 👋 I'd love to help with gift or travel ideas!
+
+A couple quick questions to point me in the right direction:
+
+1. **Which one are you looking for?** Gift ideas or travel ideas (or both)?
+
+2. **Who's it for and what's the occasion/vibe?** (e.g., ""birthday gift for my outdoorsy sister"" or ""relaxing couples trip in December"")
+
+Once I know that, I can whip up some tailored suggestions for you! 🎁✈️",end_turn,4.093541860580444,2026-01-27T19:05:01.851340+00:00,160,122,
+2,lifestuff_prompts:2,lifestuff_prompts,2,simplified,Let's generate gift or travel ideas.,"# Gift & Travel Idea Generator
+
+I'd be happy to help! To give you the best suggestions, I have a few quick questions:
+
+**Are you looking for:**
+- 🎁 **Gift ideas**
+- ✈️ **Travel ideas**
+- 🎁✈️ **Both** (like a trip as a gift)
+
+**A few details that help:**
+
+**For gifts:**
+- Who is it for? (relationship, age, gender)
+- What's your budget?
+- Any interests or hobbies?
+- What's the occasion?
+
+**For travel:**
+- Solo, couple, family, or group?
+- Budget range?
+- Preferred vibe? (adventure, relaxation, culture, nature)
+- Any time of year or trip length in mind?
+- Departing from where? (for practical suggestions)
+
+---
+
+Or if you want, just give me a quick scenario like:
+> *""Gift for my dad who loves cooking, under $100""*
+> *""Romantic getaway for 4 days in December, from NYC""*
+
+And I'll jump right in with ideas!",end_turn,7.86013650894165,2026-01-27T19:05:09.711534+00:00,15,258,
